@@ -1,0 +1,32 @@
+{
+  "tmp_root": "/tmp/gclean",
+  "log_dir": "/media/Documentos/Sanjizy Projects/gclean/logs",
+  "log_retention_days": 10,
+  "clean_patterns": [
+    "bin",
+    "obj",
+    "node_modules",
+    ".next",
+    ".nuxt",
+    "dist",
+    "build",
+    "coverage",
+    ".dart_tool",
+    "__pycache__",
+    ".pytest_cache",
+    ".mypy_cache",
+    ".ruff_cache",
+    ".tox",
+    "htmlcov",
+    "*.egg-info",
+    "target",
+    ".gradle"
+  ],
+  "exclude_dirs": [
+    ".git",
+    ".svn",
+    ".hg",
+    "/tmp/gclean",
+    "/media/Documentos/Sanjizy Projects/gclean/logs"
+  ]
+}
